@@ -1,0 +1,57 @@
+Placeholder: It shows a hint inside the input field.
+Required: It makes a field compulsory to fill in.
+Readonly: It allows users to see the value but not change it.
+Disabled: It prevents users from using the input field.
+Min: It sets the lowest allowed value.
+Max: It sets the highest allowed value.
+Maxlength: It limits the number of characters a user can enter.
+Autocomplete: It suggests previously entered information automatically.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Attributes</title>
+</head>
+<body>
+
+    <h2>HTML Form Attributes</h2>
+
+    <form>
+
+        Name:
+        <input type="text" placeholder="Enter your name" required>
+        <br><br>
+
+        Email:
+        <input type="email" placeholder="Enter your email" required>
+        <br><br>
+
+        Department:
+        <input type="text" value="Computer Science" readonly>
+        <br><br>
+
+        College:
+        <input type="text" value="ABC College" disabled>
+        <br><br>
+
+        Age:
+        <input type="number" min="17" max="25">
+        <br><br>
+
+        Username:
+        <input type="text" maxlength="10">
+        <br><br>
+
+        Phone:
+        <input type="tel" autocomplete="on">
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
